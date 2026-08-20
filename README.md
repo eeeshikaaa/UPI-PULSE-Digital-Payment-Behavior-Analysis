@@ -1,4 +1,4 @@
-# UPI Growth & Digital Payment Behavior Analysis
+# UPI PULSE : Digital Payment Behavior Analysis
 
 ## Project Summary
 
